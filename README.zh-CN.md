@@ -9,12 +9,12 @@
 
 ## 1. 仓库范围
 
-当前共 81 个 Lean 文件：
+当前共 100 个 Lean 文件：
 
 | 部分 | 文件数 | 说明 |
 |---|---:|---|
 | `ProjectionPhysics/*.lean` | 21 | 主线：光速、度规、质量锚定、电磁、引力/反引力、μ 控制、等离子体等 |
-| `ProjectionPhysics/Explorations/` | 36 | 中微子/隐纤维、质量权重桥、统计/闭包与最小编译依赖 |
+| `ProjectionPhysics/Explorations/` | 55 | 中微子/隐纤维、味/PMNS/CP 前沿、质量权重桥、统计/闭包与最小编译依赖 |
 | `ProjectionPhysics/Archive/` | 12 | 主线实际 import 所需的最小兼容依赖；不是当前理论主线 |
 | `SpiralLattice/` + 顶层晶格入口 | 10 | 无 Mathlib 依赖的强耦合晶格证明与审计入口 |
 | 顶层聚合/入口 | 2 | `ProjectionPhysics.lean`、`Main.lean` |

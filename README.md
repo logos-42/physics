@@ -10,12 +10,12 @@ A cleaned Lean repository derived from the `ProjectionPhysics` project. It keeps
 
 ## 1. Scope
 
-The repository currently contains 81 Lean files:
+The repository currently contains 100 Lean files:
 
 | Part | Files | Description |
 |---|---:|---|
 | `ProjectionPhysics/*.lean` | 21 | Main line: light speed, metric, mass anchoring, electromagnetism, gravity/anti-gravity, μ control, plasma |
-| `ProjectionPhysics/Explorations/` | 36 | Neutrino/hidden fiber, mass-weight bridges, statistics/closure, and minimal compile dependencies |
+| `ProjectionPhysics/Explorations/` | 55 | Neutrino/hidden fiber, flavour/PMNS/CP frontier, mass-weight bridges, statistics/closure, and minimal compile dependencies |
 | `ProjectionPhysics/Archive/` | 12 | Minimal compatibility dependencies required by actual imports; not current theory |
 | `SpiralLattice/` and top-level lattice entries | 10 | Mathlib-free strong-coupling lattice proofs and audit entry |
 | Top-level aggregate/entry | 2 | `ProjectionPhysics.lean`, `Main.lean` |
