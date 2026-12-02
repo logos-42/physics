@@ -41,128 +41,130 @@ Removed categories: early HIBS/hidden algebra and event clocks, glueball/colour/
 
 ### Step 1 — Time
 
-\[
+$$
 d\tau^2=dt^2-\frac{dx^2}{c^2}
-\]
+$$
 
-Comoving/photon: \(dx=c\,dt\Rightarrow d\tau^2=0\); massive matter: \(|dx|<c\,dt\Rightarrow d\tau^2>0\). Time is the reading of deviation from space flow.
+Comoving/photon: $dx=c\,dt\Rightarrow d\tau^2=0$; massive matter: $|dx|<c\,dt\Rightarrow d\tau^2>0$. Time is the reading of deviation from space flow.
 
 ### Step 2 — Mass and mass cancellation
 
-\[
+$$
 m^2=|\psi|^2,\qquad \psi\ne0\Rightarrow m>0
-\]
+$$
 
-\[
+$$
 m_{\rm eff}=s(1-\mu),\qquad \mu=1\Rightarrow m_{\rm eff}=0
-\]
+$$
 
-This is the comoving/free-fall condition; levitation additionally requires \(Q_A\approx0\) from Step 5.
+This is the comoving/free-fall condition; levitation additionally requires $Q_A\approx0$ from Step 5.
 
 ### Step 3 — Electromagnetism
 
-\[
+$$
 E=-\partial_t C,\qquad B=\nabla\times C
-\]
+$$
 
-\[
+$$
 \partial_t B=-\nabla\times E
-\]
+$$
 
-\[
+$$
 \partial_t E=c^2\nabla\times B
 \iff
 \partial_t^2 C=c^2\nabla^2 C
-\]
+$$
 
-Charge quantisation and the numerical value of \(e\) remain inputs.
+Charge quantisation and the numerical value of $e$ remain inputs.
 
 ### Step 4 — Four forces
 
-\[
+$$
 P=m(C-v)
-\]
+$$
 
-\[
+$$
 \frac{dP}{dt}=(dm)C+m(dC)-(dm)v-m(dv)
-\]
+$$
 
 The four channels are electric, nuclear, magnetic, and gravitational/inertial; this is an algebraic identity, while the physical names are interpretation.
 
 ### Step 5 — Gravity and anti-gravity
 
-\[
+$$
 g_{tt}=1-\frac{v^2}{c^2},\qquad g_{tt}=1-\frac{2\Phi}{c^2}
-\]
+$$
 
-\[
+$$
 \boxed{\Phi=\tfrac12 v^2},\qquad a=-\nabla\Phi
-\]
+$$
 
-\[
+$$
 Q_A(v)=\sum_{i\in A}(v_i-\bar v_A)^2
-\]
+$$
 
-\[
-Q_A=0\iff\nabla\Phi=0\iff\text{gravity off in region A}
-\]
+$$
+Q_A=0\iff\nabla\Phi=0
+$$
+
+Equivalently, gravity is off in region A.
 
 ### Step 6 — Controllable μ
 
-\[
+$$
 \eta=1-\frac{Q_A(v)}{Q_A(v_0)},\qquad
 \mu_{n+1}=\mu_n+\eta(1-\mu_n)
-\]
+$$
 
-\[
+$$
 \mu_n=1-(1-\eta)^n(1-\mu_0)
-\]
+$$
 
-\[
+$$
 \eta_{\rm ctrl}=
 \begin{cases}
 0,&\mu\ge\mu_T\\
 \min(\eta_{\rm inj},(\mu_T-\mu)/(1-\mu)),&\mu<\mu_T
 \end{cases}
-\]
+$$
 
 Basic-component field-source criterion:
 
-\[
+$$
 \Gamma_1+\Gamma_2=0,\ R_1=R_2
 \Rightarrow Q_A(C_1+C_2)\to0
 \Rightarrow \eta\to1
-\]
+$$
 
 ### Step 7 — Discrete spectra and gauge structure
 
-\[
+$$
 e^{i\Delta}=1\Rightarrow\Delta\in2\pi\mathbb Z
-\]
+$$
 
-\[
+$$
 P^2=P
-\]
+$$
 
 2π/4π closure gives the boson/fermion dichotomy; link variables and windings give integer `N`. On the lattice side, `SpiralLattice` provides Gauss, string theorem, and gap theorem.
 
 ### Step 8 — Reading “fast” and “instantaneous” correctly
 
-\[
+$$
 v_{\rm ph}=\omega/k,\qquad v_g=d\omega/dk
-\]
+$$
 
-\(k\to0\) gives unbounded phase speed but \(\omega\to0\), hence no channel; drag-type \(c+v\) and hierarchy-type \(c_2=\text{ratio}\cdot c\) are distinct, and `ratio=1` means no new speed.
+$k\to0$ gives unbounded phase speed but $\omega\to0$, hence no channel; drag-type $c+v$ and hierarchy-type $c_2=\mathrm{ratio}\cdot c$ are distinct, and `ratio=1` means no new speed.
 
 ### Step 9 — Neutrino and hidden-fiber frontier
 
-\[
+$$
 \mathcal S=(C,\theta,\mu),\qquad q=D_xC
-\]
+$$
 
-\[
+$$
 m=2n+1\Rightarrow\theta=\frac{n+1/2}{R}
-\]
+$$
 
 Proved: structural skeleton, reversal involution, closure sign, zero divergence, mass-weight bridges. Not proved: three-flavour count, PMNS numbers, CP phase, exact masses, cross sections, or weak chirality.
 
@@ -183,7 +185,7 @@ lake env lean Audit.lean
 ## 4. Honest boundaries
 
 - The repository contains framework-internal formal proofs only; it does not claim experimental validation or a continuum-limit proof.
-- Mass scales, coupling constants, PMNS numbers, weak cross sections, and experimental \(R_{ci}\) calibration remain outside the proved scope.
+- Mass scales, coupling constants, PMNS numbers, weak cross sections, and experimental $R_{ci}$ calibration remain outside the proved scope.
 - “Proved” means proved under the stated postulates and model choices, not that the standard Clay Yang–Mills problem is solved.
 - A successful Lean build is not experimental confirmation of the physical theory.
 
